@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "versionCode": 1,
+  "versionName": "1.0",
+  "minSdk": 35,
+  "apk": "https://github.com/michalvu/crew-support-tool/releases/download/v1.0/crew-support-tool-1.0.apk",
+  "sha256": "",
+  "size": 0,
+  "notes": { "en": "First release.", "vi": "Bản phát hành đầu tiên." }
+}
